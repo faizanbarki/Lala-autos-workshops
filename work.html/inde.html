@@ -1,0 +1,654 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lala Auto Workshop - Premium automotive repair, diagnostics and maintenance.">
+  <title>LALA AUTO | Precision & Performance</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/all.min.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+  <!-- PRELOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-logo">L<span>A</span></div>
+    <div class="loader-line"><span></span></div>
+    <p>ENGINEERING EXCELLENCE</p>
+  </div>
+
+  <!-- CURSOR -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- PROGRESS -->
+  <div class="scroll-progress"></div>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo">
+      <span class="logo-icon"><i class="fa-solid fa-car-side"></i></span>
+      <span>LALA<span class="accent">AUTO</span><small>WORKSHOP</small></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#process" class="nav-link">Process</a>
+      <a href="#gallery" class="nav-link">Gallery</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fa-solid fa-sun"></i>
+      </button>
+
+      <a href="#contact" class="nav-cta magnetic">
+        BOOK SERVICE <i class="fa-solid fa-arrow-up-right-from-square"></i>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+  <section class="hero section" id="home">
+    <div class="hero-grid">
+
+      <div class="hero-content">
+        <div class="eyebrow reveal">
+          <span class="status-dot"></span>
+          BUILT FOR PERFORMANCE
+        </div>
+
+        <h1 class="hero-title reveal">
+          WE FIX.<br>
+          <span class="outline-text">WE BUILD.</span><br>
+          <span class="accent">WE DRIVE.</span>
+        </h1>
+
+        <div class="typing-line reveal">
+          <span>YOUR VEHICLE.</span>
+          <span class="typing-text"></span>
+          <span class="typing-cursor">|</span>
+        </div>
+
+        <p class="hero-description reveal">
+          Precision diagnostics, expert repairs and premium
+          automotive care. We bring every machine back to life.
+        </p>
+
+        <div class="hero-buttons reveal">
+          <a href="#services" class="btn btn-primary magnetic">
+            EXPLORE SERVICES <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#about" class="btn btn-outline magnetic">
+            OUR STORY <i class="fa-solid fa-play"></i>
+          </a>
+        </div>
+
+        <div class="hero-social reveal">
+          <div class="avatar-stack">
+            <span><i class="fa-solid fa-user-gear"></i></span>
+            <span><i class="fa-solid fa-car"></i></span>
+            <span><i class="fa-solid fa-wrench"></i></span>
+          </div>
+          <p>Professional care. <strong>Every mile.</strong></p>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="hero-image-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+            alt="Performance car"
+            class="hero-img"
+          >
+          <div class="hero-image-overlay"></div>
+
+          <div class="floating-card card-top">
+            <i class="fa-solid fa-gauge-high"></i>
+            <div><strong>PRECISION</strong><small>Every Detail</small></div>
+          </div>
+
+          <div class="floating-card card-bottom">
+            <i class="fa-solid fa-shield-halved"></i>
+            <div><strong>QUALITY FIRST</strong><small>Built on Trust</small></div>
+          </div>
+
+          <div class="hero-circle">
+            <span>LA</span>
+            <small>AUTO</small>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="hero-bottom">
+      <span>01 / 04</span>
+      <span>SCROLL TO DISCOVER <i class="fa-solid fa-arrow-down"></i></span>
+      <span>PRECISION AUTOMOTIVE</span>
+    </div>
+  </section>
+
+  <!-- INFINITE TICKER -->
+  <section class="ticker">
+    <div class="ticker-track">
+      <div class="ticker-group">
+        <span>ENGINE REPAIR</span><i class="fa-solid fa-gear"></i>
+        <span>CAR CARE</span><i class="fa-solid fa-bolt"></i>
+        <span>DIAGNOSTICS</span><i class="fa-solid fa-car-side"></i>
+        <span>PERFORMANCE</span><i class="fa-solid fa-wrench"></i>
+        <span>EXCELLENCE</span><i class="fa-solid fa-star"></i>
+      </div>
+      <div class="ticker-group" aria-hidden="true">
+        <span>ENGINE REPAIR</span><i class="fa-solid fa-gear"></i>
+        <span>CAR CARE</span><i class="fa-solid fa-bolt"></i>
+        <span>DIAGNOSTICS</span><i class="fa-solid fa-car-side"></i>
+        <span>PERFORMANCE</span><i class="fa-solid fa-wrench"></i>
+        <span>EXCELLENCE</span><i class="fa-solid fa-star"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="section-label reveal">
+      <span>01 — ABOUT US</span>
+      <i class="fa-solid fa-arrow-down-right-from-square"></i>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-left reveal">
+        <h2 class="section-title">
+          NOT JUST A<br>
+          <span class="accent">WORKSHOP.</span>
+        </h2>
+
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=85" alt="Workshop">
+          <div class="image-tag">LALA AUTO / EST. EXCELLENCE</div>
+        </div>
+      </div>
+
+      <div class="about-right reveal">
+        <div class="about-big-number">LA<span>01</span></div>
+
+        <p class="about-text">
+          We believe every car deserves the right care.
+          Our team combines practical experience, modern
+          tools and genuine passion to deliver dependable
+          automotive solutions.
+        </p>
+
+        <div class="about-feature">
+          <div class="feature-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+          <div><h3>Skilled Technicians</h3><p>Dedicated professionals and quality workmanship.</p></div>
+        </div>
+
+        <div class="about-feature">
+          <div class="feature-icon"><i class="fa-solid fa-microchip"></i></div>
+          <div><h3>Modern Diagnostics</h3><p>Smart inspection and accurate fault detection.</p></div>
+        </div>
+
+        <div class="about-feature">
+          <div class="feature-icon"><i class="fa-solid fa-heart"></i></div>
+          <div><h3>Customer First</h3><p>Honest service and a better repair experience.</p></div>
+        </div>
+
+        <a href="#contact" class="text-link">GET TO KNOW US <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats section">
+    <div class="stats-grid">
+      <div class="stat-card reveal">
+        <span class="stat-icon"><i class="fa-solid fa-car"></i></span>
+        <h3><span class="counter" data-target="1000">0</span><span>+</span></h3>
+        <p>Cars Serviced</p>
+      </div>
+      <div class="stat-card reveal">
+        <span class="stat-icon"><i class="fa-solid fa-wrench"></i></span>
+        <h3><span class="counter" data-target="15">0</span><span>+</span></h3>
+        <p>Services Offered</p>
+      </div>
+      <div class="stat-card reveal">
+        <span class="stat-icon"><i class="fa-solid fa-user-gear"></i></span>
+        <h3><span class="counter" data-target="10">0</span><span>+</span></h3>
+        <p>Expert Team</p>
+      </div>
+      <div class="stat-card reveal">
+        <span class="stat-icon"><i class="fa-solid fa-award"></i></span>
+        <h3><span class="counter" data-target="100">0</span><span>%</span></h3>
+        <p>Commitment</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services section" id="services">
+    <div class="section-label reveal">
+      <span>02 — OUR SERVICES</span>
+      <span>BUILT TO KEEP YOU MOVING</span>
+    </div>
+
+    <div class="section-heading reveal">
+      <h2 class="section-title">WHAT WE <span class="accent">DO.</span></h2>
+      <p>Complete automotive care. One trusted destination.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <article class="service-card reveal tilt">
+        <div class="service-top">
+          <span class="service-number">01</span>
+          <i class="fa-solid fa-engine service-icon"></i>
+        </div>
+        <h3>Engine Repair</h3>
+        <p>Engine inspection, troubleshooting and mechanical repair.</p>
+        <a href="#contact" class="service-link">EXPLORE <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+
+      <article class="service-card reveal tilt">
+        <div class="service-top">
+          <span class="service-number">02</span>
+          <i class="fa-solid fa-microchip service-icon"></i>
+        </div>
+        <h3>Computer Diagnostics</h3>
+        <p>Vehicle scanning, fault codes and system diagnosis.</p>
+        <a href="#contact" class="service-link">EXPLORE <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+
+      <article class="service-card reveal tilt">
+        <div class="service-top">
+          <span class="service-number">03</span>
+          <i class="fa-solid fa-oil-can service-icon"></i>
+        </div>
+        <h3>Oil & Maintenance</h3>
+        <p>Oil changes, filters, fluid checks and maintenance.</p>
+        <a href="#contact" class="service-link">EXPLORE <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+
+      <article class="service-card reveal tilt">
+        <div class="service-top">
+          <span class="service-number">04</span>
+          <i class="fa-solid fa-car-burst service-icon"></i>
+        </div>
+        <h3>Suspension & Brakes</h3>
+        <p>Brake servicing, suspension and ride quality solutions.</p>
+        <a href="#contact" class="service-link">EXPLORE <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+
+      <article class="service-card reveal tilt">
+        <div class="service-top">
+          <span class="service-number">05</span>
+          <i class="fa-solid fa-battery-full service-icon"></i>
+        </div>
+        <h3>Electrical Work</h3>
+        <p>Electrical troubleshooting, battery and wiring checks.</p>
+        <a href="#contact" class="service-link">EXPLORE <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+
+      <article class="service-card reveal tilt">
+        <div class="service-top">
+          <span class="service-number">06</span>
+          <i class="fa-solid fa-spray-can-sparkles service-icon"></i>
+        </div>
+        <h3>Detailing & Care</h3>
+        <p>Cleaning, detailing and appearance improvements.</p>
+        <a href="#contact" class="service-link">EXPLORE <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- BIG TEXT STRIP -->
+  <section class="statement">
+    <div class="statement-inner reveal">
+      <p>YOUR CAR.</p>
+      <p class="outline-text">OUR PASSION.</p>
+      <p>YOUR TRUST.</p>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why section">
+    <div class="section-label reveal">
+      <span>03 — WHY LALA AUTO</span>
+      <span>THE DIFFERENCE IS IN THE DETAIL</span>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-heading reveal">
+        <h2 class="section-title">ENGINEERED<br>FOR <span class="accent">TRUST.</span></h2>
+        <p>More than fixing problems. We deliver confidence every time you drive.</p>
+      </div>
+
+      <div class="why-item reveal">
+        <span class="why-num">01</span>
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <h3>Transparent Inspection</h3>
+        <p>We inspect carefully and explain what your vehicle needs.</p>
+      </div>
+
+      <div class="why-item reveal">
+        <span class="why-num">02</span>
+        <i class="fa-solid fa-toolbox"></i>
+        <h3>Quality Work</h3>
+        <p>Attention to detail in every repair and maintenance task.</p>
+      </div>
+
+      <div class="why-item reveal">
+        <span class="why-num">03</span>
+        <i class="fa-solid fa-clock"></i>
+        <h3>Efficient Service</h3>
+        <p>We work to get your vehicle back on the road efficiently.</p>
+      </div>
+
+      <div class="why-item reveal">
+        <span class="why-num">04</span>
+        <i class="fa-solid fa-handshake"></i>
+        <h3>Honest Approach</h3>
+        <p>Clear communication and customer-focused service.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process section" id="process">
+    <div class="section-label reveal">
+      <span>04 — OUR PROCESS</span>
+      <span>STRAIGHTFORWARD & RELIABLE</span>
+    </div>
+
+    <h2 class="section-title reveal">HOW IT <span class="accent">WORKS.</span></h2>
+
+    <div class="process-grid">
+      <div class="process-card reveal">
+        <div class="process-icon"><i class="fa-solid fa-calendar-check"></i></div>
+        <span>STEP 01</span>
+        <h3>Book Your Visit</h3>
+        <p>Contact us and tell us about your vehicle.</p>
+      </div>
+
+      <div class="process-card reveal">
+        <div class="process-icon"><i class="fa-solid fa-stethoscope"></i></div>
+        <span>STEP 02</span>
+        <h3>Vehicle Inspection</h3>
+        <p>We inspect your car and identify the problem.</p>
+      </div>
+
+      <div class="process-card reveal">
+        <div class="process-icon"><i class="fa-solid fa-gear"></i></div>
+        <span>STEP 03</span>
+        <h3>Expert Repair</h3>
+        <p>We perform the repair and maintenance work.</p>
+      </div>
+
+      <div class="process-card reveal">
+        <div class="process-icon"><i class="fa-solid fa-road"></i></div>
+        <span>STEP 04</span>
+        <h3>Drive Away</h3>
+        <p>Enjoy a smoother and more confident journey.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery section" id="gallery">
+    <div class="section-label reveal">
+      <span>05 — OUR WORK</span>
+      <span>INSIDE THE WORKSHOP</span>
+    </div>
+
+    <div class="section-heading reveal">
+      <h2 class="section-title">WORK IN <span class="accent">ACTION.</span></h2>
+      <p>A glimpse of automotive craftsmanship.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item gallery-large reveal">
+        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=85" alt="Automotive work" loading="lazy">
+        <div class="gallery-overlay"><span>01 / AUTOMOTIVE</span><i class="fa-solid fa-expand"></i></div>
+      </div>
+
+      <div class="gallery-item reveal">
+        <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=85" alt="Mechanic workshop" loading="lazy">
+        <div class="gallery-overlay"><span>02 / WORKSHOP</span><i class="fa-solid fa-expand"></i></div>
+      </div>
+
+      <div class="gallery-item reveal">
+        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=85" alt="Car" loading="lazy">
+        <div class="gallery-overlay"><span>03 / PERFORMANCE</span><i class="fa-solid fa-expand"></i></div>
+      </div>
+
+      <div class="gallery-item reveal">
+        <img src="https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&fit=crop&w=900&q=85" alt="Automotive" loading="lazy">
+        <div class="gallery-overlay"><span>04 / ENGINEERING</span><i class="fa-solid fa-expand"></i></div>
+      </div>
+
+      <div class="gallery-item gallery-large reveal">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=85" alt="Premium vehicle" loading="lazy">
+        <div class="gallery-overlay"><span>05 / DETAILING</span><i class="fa-solid fa-expand"></i></div>
+      </div>
+    </div>
+
+    <p class="gallery-note">Images are illustrative. Replace with real workshop photos.</p>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews section">
+    <div class="section-label reveal">
+      <span>06 — CLIENT EXPERIENCE</span>
+      <span>TRUST BUILT THROUGH SERVICE</span>
+    </div>
+
+    <h2 class="section-title reveal">CLIENT <span class="accent">STORIES.</span></h2>
+
+    <div class="reviews-grid">
+      <article class="review-card reveal">
+        <div class="review-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <i class="fa-solid fa-quote-right quote-icon"></i>
+        <p>Professional service and great attention to detail. A clean and reliable experience.</p>
+        <div class="review-author"><div class="review-avatar"><i class="fa-solid fa-user"></i></div><div><strong>Customer</strong><small>Vehicle Owner</small></div></div>
+      </article>
+
+      <article class="review-card reveal">
+        <div class="review-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <i class="fa-solid fa-quote-right quote-icon"></i>
+        <p>Very helpful team. They explained the issue and handled the work properly.</p>
+        <div class="review-author"><div class="review-avatar"><i class="fa-solid fa-user"></i></div><div><strong>Customer</strong><small>Vehicle Owner</small></div></div>
+      </article>
+
+      <article class="review-card reveal">
+        <div class="review-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <i class="fa-solid fa-quote-right quote-icon"></i>
+        <p>A great place for vehicle maintenance. Good communication and attention.</p>
+        <div class="review-author"><div class="review-avatar"><i class="fa-solid fa-user"></i></div><div><strong>Customer</strong><small>Vehicle Owner</small></div></div>
+      </article>
+    </div>
+    <p class="gallery-note">Sample reviews — replace with genuine customer testimonials.</p>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq section">
+    <div class="section-label reveal">
+      <span>07 — FAQ</span>
+      <span>ANSWERS MADE SIMPLE</span>
+    </div>
+
+    <div class="faq-grid">
+      <div class="faq-heading reveal">
+        <h2 class="section-title">GOT <span class="accent">QUESTIONS?</span></h2>
+        <p>Here are some common questions about our workshop and services.</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <button class="faq-question">What services do you provide? <i class="fa-solid fa-plus"></i></button>
+          <div class="faq-answer"><p>We offer mechanical repair, diagnostics, maintenance, electrical work and other automotive services.</p></div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question">How do I book an appointment? <i class="fa-solid fa-plus"></i></button>
+          <div class="faq-answer"><p>You can contact us using the website booking form, which will send your details to WhatsApp.</p></div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question">Can I send a video of my car problem? <i class="fa-solid fa-plus"></i></button>
+          <div class="faq-answer"><p>Yes, you can send a vehicle video directly through WhatsApp. The website itself does not upload videos to a server.</p></div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question">Do you inspect vehicles before repairs? <i class="fa-solid fa-plus"></i></button>
+          <div class="faq-answer"><p>Vehicle inspection helps us understand the problem and discuss the required work with you.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="section-label reveal">
+      <span>08 — CONTACT</span>
+      <span>LET'S GET YOUR CAR MOVING</span>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h2 class="section-title">LET'S FIX<br><span class="accent">THAT.</span></h2>
+        <p>Tell us what your vehicle needs. Let's make your next drive better.</p>
+
+        <div class="contact-detail">
+          <i class="fa-solid fa-phone"></i>
+          <div><small>CALL / WHATSAPP</small><strong>+92......</strong></div>
+        </div>
+
+        <div class="contact-detail">
+          <i class="fa-solid fa-location-dot"></i>
+          <div><small>WORKSHOP LOCATION</small><strong>Pakistan Sindh Karachi.</strong></div>
+        </div>
+
+        <div class="contact-detail">
+          <i class="fa-solid fa-clock"></i>
+          <div><small>WORKING HOURS</small><strong>24 Hours Available.</strong></div>
+        </div>
+
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.facebook.com/profile.php?id=61596920465289" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm">
+        <div class="form-heading"><i class="fa-solid fa-paper-plane"></i><span>SERVICE REQUEST</span></div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="customerName">Your Name</label>
+            <input type="text" id="customerName" placeholder="Full name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="customerPhone">Phone Number</label>
+            <input type="tel" id="customerPhone" placeholder="+92...." required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="vehicleName">Vehicle</label>
+          <input type="text" id="vehicleName" placeholder="e.g. Honda Civic 2018" required>
+        </div>
+
+        <div class="form-group">
+          <label for="serviceType">Service</label>
+          <select id="serviceType" required>
+            <option value="">Select a service</option>
+            <option>Engine Repair</option>
+            <option>Computer Diagnostics</option>
+            <option>Oil & Maintenance</option>
+            <option>Suspension & Brakes</option>
+            <option>Electrical Work</option>
+            <option>Detailing & Care</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="customerMessage">Describe the problem</label>
+          <textarea id="customerMessage" rows="4" placeholder="Tell us about your vehicle..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary form-submit magnetic">
+          SEND TO WHATSAPP <i class="fa-brands fa-whatsapp"></i>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- CTA STRIP -->
+  <section class="cta-strip">
+    <div class="cta-content reveal">
+      <h2>READY TO <span class="accent">ROLL?</span></h2>
+      <a href="#contact" class="btn btn-dark magnetic">BOOK YOUR SERVICE <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <a href="#home" class="logo footer-logo">
+        <span class="logo-icon"><i class="fa-solid fa-car-side"></i></span>
+        <span>LALA<span class="accent">AUTO</span><small>WORKSHOP</small></span>
+      </a>
+
+      <p>Built on trust. Driven by precision.</p>
+
+      <a href="#home" class="footer-top-link">BACK TO TOP <i class="fa-solid fa-arrow-up"></i></a>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> LALA AUTO WORKSHOP</span>
+      <span>ENGINEERED FOR THE ROAD.</span>
+    </div>
+  </footer>
+
+  <!-- FLOATING BUTTONS -->
+  <a href="" class="whatsapp-float" id="whatsappFloat" aria-label="WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span>LET'S TALK</span>
+  </a>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" aria-label="Close">&times;</button>
+    <img src="" alt="Expanded gallery image" id="lightboxImg">
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"><i class="fa-solid fa-circle-check"></i><span></span></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
